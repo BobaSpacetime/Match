@@ -65,6 +65,16 @@ while True:
                     break
             if released_on_valid_area == True and clicked_on_valid_area == True:
                 pygame.draw.circle(screen, "#88C67F", end_pos, 5)
+                correct = False
+                for x,y in correctanswers:
+                    if x == start_rect and y == end_rect:
+                        correct = True
+                        pygame.draw.line(screen, "#8AE6FF", start_pos, end_pos, 5)
+                        pygame.display.update()
+                        break
+                if correct == False:
+                    pygame.draw.line(screen, "#FF8AE2", start_pos, end_pos, 5)
+                    pygame.display.update()
         if event.type == pygame.QUIT:
             pygame.quit()
     pygame.display.update()
