@@ -32,10 +32,10 @@ ssr = pygame.Rect(45, 125, 90, 90)
 lr = pygame.Rect(45, 225, 90, 90)
 trr = pygame.Rect(45, 325, 90, 90)
 
-cctr = pygame.Rect(445, 60, 100, 25)
-sstr = pygame.Rect(445, 160, 110, 25)
-ltr = pygame.Rect(445, 260, 45, 25)
-trtr = pygame.Rect(445, 360, 145, 25)
+trtr = pygame.Rect(445, 60, 100, 25)
+cctr = pygame.Rect(445, 160, 110, 25)
+sstr = pygame.Rect(445, 260, 45, 25)
+ltr = pygame.Rect(445, 360, 145, 25)
 
 correctanswers = [(ccr, cctr), (ssr, sstr), (lr, ltr), (trr,  trtr)]
 start_pos = None
